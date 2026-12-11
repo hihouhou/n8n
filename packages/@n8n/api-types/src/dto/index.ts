@@ -83,6 +83,7 @@ export { UnpublishedWorkflowsReminderShownDto } from './instance-ai/unpublished-
 export { TrackPageHideEventRequestDto } from './telemetry/track-page-hide-event-request.dto';
 export { AssistantThreadTabsRequestDto } from './assistant/assistant-thread-tabs-request.dto';
 export { AssistantSetupCredentialMetadataRequestDto } from './assistant/assistant-setup-credential-metadata-request.dto';
+export { AssistantDismissContextKeyRequestDto } from './assistant/assistant-dismiss-context-key-request.dto';
 export { AssistantAgentTargetRequestDto } from './assistant/assistant-agent-target-request.dto';
 export { AssistantAgentFeedbackRequestDto } from './assistant/assistant-agent-feedback-request.dto';
 export {
@@ -752,6 +753,7 @@ export {
 } from './executions/execution-redaction-query.dto';
 export { DeleteExecutionsDto } from './executions/delete-executions.dto';
 export { GetExecutionQueryDto } from './executions/get-execution-query.dto';
+export type { ExecutionProgressResponse } from './executions/execution-progress-response';
 export { ListExecutionsQueryDto } from './executions/list-executions-query.dto';
 export {
 	ExecutionPublicDto,
@@ -867,6 +869,7 @@ export {
 export {
 	PROMOTION_BRANCH_PREFIX,
 	PROMOTION_COMMIT_MESSAGE_MAX_LENGTH,
+	PROMOTION_DISPLAY_NAME_MAX_LENGTH,
 	promotionCommitMessageSchema,
 	promotionDisplayNameSchema,
 } from './promotions/promotion-common.dto';
